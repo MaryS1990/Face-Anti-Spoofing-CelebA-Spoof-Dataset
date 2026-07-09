@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# Model files
+*.h5
+*.keras
+*.ckpt
+
+# NumPy arrays
+*.npy
+*.npz
+
+# Dataset
+data/*
+!data/README.md
+
+# Trained models
+models/*
+!models/README.md
+
+# OS files
+.DS_Store
+Thumbs.db
